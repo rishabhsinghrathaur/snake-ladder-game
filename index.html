@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake & Ladder - Modern Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <h1>🐍 Snake & Ladder</h1>
+            <p class="subtitle">Modern Edition</p>
+        </header>
+
+        <div class="game-wrapper">
+            <div class="board-section">
+                <div class="board" id="board"></div>
+            </div>
+
+            <div class="controls-section">
+                <div class="player-info">
+                    <h2>Players</h2>
+                    <div class="players-list" id="playersList"></div>
+                </div>
+
+                <div class="dice-section">
+                    <div class="dice-container">
+                        <div class="dice" id="dice">
+                            <div class="dice-face" id="diceFace"></div>
+                        </div>
+                        <button class="roll-btn" id="rollBtn" disabled>
+                            <span>Roll Dice</span>
+                        </button>
+                    </div>
+                    <div class="dice-result" id="diceResult"></div>
+                </div>
+
+                <div class="game-log">
+                    <h3>Game Log</h3>
+                    <div class="log-entries" id="logEntries"></div>
+                </div>
+
+                <button class="new-game-btn" id="newGameBtn">New Game</button>
+            </div>
+        </div>
+
+        <div class="modal" id="winnerModal">
+            <div class="modal-content">
+                <h2>🎉 Congratulations!</h2>
+                <p id="winnerText"></p>
+                <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
